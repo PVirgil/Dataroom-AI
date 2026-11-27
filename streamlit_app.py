@@ -17,7 +17,7 @@ client = Groq(api_key=GROQ_API_KEY)
 
 # Helper
 
-def call_llm(prompt: str, model: str = "llama-3.1-8b-instant") -> str:
+def call_llm(prompt: str, model: str = "openai/gpt-oss-120b") -> str:
     try:
         response = client.chat.completions.create(
             model=model,
